@@ -1,3 +1,14 @@
+// reilly
+// project 3
+// cs1720
+// i AM a f@#$ing programmer!
+
+// hope you guys like it, it was very fun to make!
+
+// NOTE Pokemon.java is a class that is needed to run this code!
+
+// anyways, great class, great projects
+
 import java.net.URI;
 import java.net.http.HttpClient;
 import java.net.http.HttpRequest;
